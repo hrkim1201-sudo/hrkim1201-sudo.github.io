@@ -1,0 +1,18 @@
+- id: under-reviews
+  name: Under reviews
+  ko: 심사 중 논문
+- id: international-journals
+  name: International journals
+  ko: 국제 학술지
+- id: domestic-journals
+  name: Domestic journals
+  ko: 국내 학술지
+- id: international-proceedings
+  name: International proceedings
+  ko: 국제 학술대회 논문
+- id: domestic-proceedings
+  name: Domestic proceedings
+  ko: 국내 학술대회 논문
+- id: patents
+  name: Patents
+  ko: 특허

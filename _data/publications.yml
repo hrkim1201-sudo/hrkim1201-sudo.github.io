@@ -1,0 +1,18 @@
+- id: kim2026radiomap
+  category: domestic-journals
+  title: Autonomous Exploration-Based Radio Map Construction for Indoor Localization Using a Mobile Robot Platform
+  title_ko: 모바일 로봇을 활용한 자율탐사 기반 실내 위치 추정용 Radio Map 구축 연구
+  authors:
+    - Jonghyeon Kim
+    - Haeram Kim
+    - Boseong Kim
+    - Sungmin Park
+    - Beomju Shin
+  owner_author: Haeram Kim
+  venue: Journal of Positioning, Navigation, and Timing
+  year: 2026
+  volume: 15
+  issue: 3
+  pages: 381–389
+  doi: 10.11003/JPNT.2026.15.3.381
+  source: https://koreascience.or.kr/article/JAKO202627436149739.page?lang=en
