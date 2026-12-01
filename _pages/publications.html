@@ -1,0 +1,32 @@
+---
+layout: page
+title: Publications
+nav: publications
+permalink: /publications.html
+eyebrow: 연구 실적
+---
+<div class="catalog">
+  <nav class="catalog-index" aria-label="실적 분류 바로가기">
+    {% for group in site.data.categories %}<a href="#{{ group.id }}">{{ group.ko }}</a>{% endfor %}
+  </nav>
+  <div class="catalog-body">
+    {% for group in site.data.categories %}
+    {% assign records = site.data.publications | where: 'category', group.id %}
+    <section class="pub-group" id="{{ group.id }}" aria-labelledby="heading-{{ group.id }}">
+      <div class="group-heading"><h2 id="heading-{{ group.id }}" lang="en">{{ group.name }}</h2><span>{{ group.ko }}</span></div>
+      {% for record in records %}
+      <article class="paper" id="{{ record.id }}">
+        <p class="metadata">{{ record.year }} · {{ group.ko }}</p>
+        <h3 lang="en"><a href="{{ record.source | escape }}">{{ record.title | escape }}</a></h3>
+        <p class="ko-title">{{ record.title_ko }}</p>
+        <p class="authors" lang="en">{% for author in record.authors %}{% if author == record.owner_author %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+        <p class="venue" lang="en"><i>{{ record.venue }}</i>, {{ record.volume }}({{ record.issue }}), {{ record.pages }} ({{ record.year }}).</p>
+        <a class="underlink doi" href="https://doi.org/{{ record.doi }}">DOI {{ record.doi }}</a>
+      </article>
+      {% else %}
+      <p class="empty">등록된 실적이 없습니다.</p>
+      {% endfor %}
+    </section>
+    {% endfor %}
+  </div>
+</div>
