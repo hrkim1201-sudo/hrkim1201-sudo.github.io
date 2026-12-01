@@ -1,0 +1,6 @@
+title: 김해람 · KimHaeram
+lang: ko
+description: 한림대학교 차세대항법연구실 김해람의 실내 측위 연구와 논문.
+include: [_pages]
+exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, vendor, .bundle]
+disable_disk_cache: true
