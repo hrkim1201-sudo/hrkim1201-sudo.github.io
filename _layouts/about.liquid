@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{% assign profile = site.data.profile %}
+<div class="post">
+  <header class="hero">
+    <div class="hero-identity">
+      <p class="kicker" lang="en">Hallym University · {{ profile.lab_short }}</p>
+      <h1><span class="hero-name" lang="en">{{ profile.display_name }}</span><span class="ko-name">{{ profile.name }}</span></h1>
+    </div>
+    <div class="hero-bio">
+      <p class="role">{{ profile.university }} {{ profile.department }} · {{ profile.role }}<br><a href="{{ profile.lab_url }}">{{ profile.lab }} ({{ profile.lab_short }})</a></p>
+      <p class="intro">실내에서 측정한 블루투스 신호로 위치를 추정하는 방법을 연구합니다. 관심 분야는 핑거프린팅과 저전력 블루투스(BLE) 측위입니다.</p>
+      <div class="actions"><a href="research.html">연구 분야</a><a href="publications.html">논문 목록</a></div>
+    </div>
+    <img class="portrait" src="assets/images/kim-haeram.jpg" width="660" height="880" alt="김해람 프로필 사진">
+  </header>
+  {{ content }}
+</div>
