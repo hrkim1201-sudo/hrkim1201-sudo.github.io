@@ -1,0 +1,6 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% unless page.nav == 'about' %}{{ page.title | escape }} · {% endunless %}{{ site.title | escape }}</title>
+<meta name="description" content="{{ page.summary | default: site.description | escape }}">
+<meta name="theme-color" content="#29212a">
+<link rel="stylesheet" href="assets/site.css">

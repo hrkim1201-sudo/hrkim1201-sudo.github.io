@@ -1,0 +1,11 @@
+<a class="skip" href="#main">본문으로 이동</a>
+<header class="masthead">
+  <div class="wrap nav-row">
+    <a class="wordmark" href="index.html" lang="en">Signal Notes</a>
+    <nav aria-label="주 메뉴" lang="en">
+      <a href="index.html"{% if page.nav == 'about' %} aria-current="page"{% endif %}>About</a>
+      <a href="research.html"{% if page.nav == 'research' %} aria-current="page"{% endif %}>Research</a>
+      <a href="publications.html"{% if page.nav == 'publications' %} aria-current="page"{% endif %}>Publications</a>
+    </nav>
+  </div>
+</header>

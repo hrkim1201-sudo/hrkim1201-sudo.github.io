@@ -1,0 +1,11 @@
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span>김해람 <span class="footer-divider">/</span> 한림대학교 차세대항법연구실</span>
+    <div class="footer-links">
+      {% if site.data.profile.scholar_url %}<a href="{{ site.data.profile.scholar_url | escape }}">Google Scholar</a>{% endif %}
+      {% if site.data.profile.github_url %}<a href="{{ site.data.profile.github_url | escape }}">GitHub</a>{% endif %}
+      <a href="{{ site.data.profile.members_url }}">연구실 구성원</a>
+      <a href="https://www.hallym.ac.kr/">한림대학교</a>
+    </div>
+  </div>
+</footer>
