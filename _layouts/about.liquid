@@ -11,7 +11,11 @@ layout: default
     <div class="hero-bio">
       <p class="role">{{ profile.university }} {{ profile.department }} · {{ profile.role }}<br><a href="{{ profile.lab_url }}">{{ profile.lab }} ({{ profile.lab_short }})</a></p>
       <p class="intro">실내에서 측정한 블루투스 신호로 위치를 추정하는 방법을 연구합니다. 관심 분야는 핑거프린팅과 저전력 블루투스(BLE) 측위입니다.</p>
-      <div class="actions"><a href="research.html">연구 분야</a><a href="publications.html">논문 목록</a></div>
+      <div class="actions">
+        <a href="research.html">연구 분야</a>
+        <a href="publications.html">논문 목록</a>
+        {% if profile.github_url %}<a href="{{ profile.github_url | escape }}" lang="en">GitHub</a>{% endif %}
+      </div>
     </div>
     <img class="portrait" src="assets/images/kim-haeram.jpg" width="660" height="880" alt="김해람 프로필 사진">
   </header>
