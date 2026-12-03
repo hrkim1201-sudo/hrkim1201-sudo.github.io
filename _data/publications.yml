@@ -9,6 +9,8 @@
     - Sungmin Park
     - Beomju Shin
   owner_author: Haeram Kim
+  role: 공동저자
+  published_on: "2026-09-15"
   venue: Journal of Positioning, Navigation, and Timing
   year: 2026
   volume: 15
@@ -16,3 +18,38 @@
   pages: 381–389
   doi: 10.11003/JPNT.2026.15.3.381
   source: https://koreascience.or.kr/article/JAKO202627436149739.page?lang=en
+
+- id: kim2026occupancy
+  category: domestic-proceedings
+  title: A Random MAC Address Matching Algorithm Based on BLE Advertising Signals for Occupancy Estimation
+  title_ko: BLE Advertising 신호 기반 랜덤한 MAC 주소 매칭 알고리즘 및 재실 인원 추정
+  authors:
+    - Haeram Kim
+    - Wonyoung Choi
+    - Boseong Kim
+    - Beomju Shin
+  owner_author: Haeram Kim
+  role: 제1저자 · 구두 발표
+  venue: 2026년 항법시스템학회 정기학술대회 논문집
+  year: 2026
+  session: C6-2
+  pages: 267–271
+  source: https://ipnt.or.kr/2026fproc/77
+
+- id: park2026turtlebot
+  category: domestic-proceedings
+  title: Indoor Localization Radio Map Construction Using TurtleBot4-Based Autonomous Exploration
+  title_ko: TurtleBot4 기반 자율탐사를 이용한 실내 위치 추정용 Radio Map 구축
+  authors:
+    - Sungmin Park
+    - Jonghyeon Kim
+    - Haeram Kim
+    - Boseong Kim
+    - Beomju Shin
+  owner_author: Haeram Kim
+  role: 공동저자
+  venue: 2026년 항법시스템학회 정기학술대회 논문집
+  year: 2026
+  session: C6-3
+  pages: 273–275
+  source: https://ipnt.or.kr/2026fproc/78

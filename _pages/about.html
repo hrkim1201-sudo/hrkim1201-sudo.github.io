@@ -6,23 +6,35 @@ permalink: /index.html
 ---
 <div class="home-features">
   <section id="academic-activity">
-    <h2 class="section-heading">학술활동</h2>
+    <h2 class="section-heading">학회 발표</h2>
+    {% assign talk = site.data.publications | where: "id", "kim2026occupancy" | first %}
     <figure class="conference">
       <a href="assets/images/ipnt-2026-presentation.jpg" aria-label="2026 항법시스템학회 발표 사진 크게 보기"><img src="assets/images/ipnt-2026-presentation.jpg" width="1728" height="1296" loading="lazy" alt="발표자와 BLE 신호를 이용한 식당 이용 인원 추정 발표의 제목 화면"></a>
       <figcaption>
         <p class="metadata"><time datetime="2026-11-06">2026. 11. 06.</time> · 제주</p>
         <h3>BLE Advertising 신호 기반 주소 연결 및 식당 이용 인원 추정</h3>
-        <p>항법시스템학회 정기학술대회 구두 발표</p>
+        <p>항법시스템학회 정기학술대회에서 대학 식당의 BLE 신호로 이용 인원을 추정한 연구를 발표했습니다.</p>
+        <a class="underlink" href="{{ talk.source | escape }}">학회 논문집에서 발표 논문 보기</a>
       </figcaption>
     </figure>
   </section>
   <section class="featured-paper">
     <h2 class="section-heading">공동저자 논문</h2>
     {% assign paper = site.data.publications | where: "id", "kim2026radiomap" | first %}
-    <p class="metadata">{{ paper.year }} · JPNT</p>
+    <p class="metadata"><time datetime="{{ paper.published_on }}">{{ paper.published_on | date: "%Y. %m. %d." }}</time> · JPNT 게재</p>
     <h3><a href="publications.html#{{ paper.id }}">{{ paper.title_ko }}</a></h3>
     <p>이동 로봇이 실내를 탐색하며 기록한 위치와 BLE 신호 세기로 핑거프린팅용 무선 신호 지도를 구축하는 방법을 다룬 논문입니다.</p>
     <p class="paper-citation" lang="en"><i>{{ paper.venue }}</i><br>{{ paper.volume }}({{ paper.issue }}), {{ paper.pages }}</p>
     <a class="underlink" href="publications.html#{{ paper.id }}">저자 및 논문 정보</a>
   </section>
 </div>
+<section class="ledger" id="education">
+  <div class="ledger-label"><h2>학력과 이력</h2></div>
+  <div>
+    <p class="metadata"><time datetime="2026-09">2026. 09.</time> – 현재</p>
+    <p><strong>{{ site.data.profile.university }} {{ site.data.profile.department }} 석사과정 재학</strong><br><a href="{{ site.data.profile.members_url }}">{{ site.data.profile.lab }}({{ site.data.profile.lab_short }})</a></p>
+    <hr>
+    <p class="metadata"><time datetime="2021">2021</time> – <time datetime="2026-08">2026. 08.</time></p>
+    <p><strong>한림대학교 소프트웨어학부 졸업</strong><br>학부 재학 중 군 복무 · <time datetime="2022-02">2022. 02.</time> – <time datetime="2023-08">2023. 08.</time></p>
+  </div>
+</section>
