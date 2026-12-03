@@ -14,8 +14,18 @@ description: 실내에서 측정한 무선 신호에는 그 장소를 구별할 
   <div class="ledger-label"><h2 lang="en">BLE localization</h2><span>저전력 블루투스 측위</span></div>
   <div><p>실내 곳곳에서 수신한 블루투스 저에너지(Bluetooth Low Energy, BLE) 신호를 위치 추정에 활용합니다. 같은 송신기의 신호도 벽이나 주변 환경에 따라 다르게 관측되므로, 여러 지점의 측정값을 함께 살펴봅니다.</p></div>
 </section>
-<section class="research-note">
-  <h2>두 연구 주제가 만나는 지점</h2>
-  <p>공동 연구에서는 이동 로봇의 위치와 BLE 수신 신호 세기를 함께 기록해 핑거프린팅에 필요한 지도를 만들었습니다.</p>
-  <a class="underlink" href="publications.html#kim2026radiomap">관련 논문 읽기</a>
+<section aria-labelledby="research-cases">
+  <h2 class="section-heading" id="research-cases">연구 사례</h2>
+  <article class="research-note">
+    <p class="metadata">2026 · 공동 연구</p>
+    <h3>로봇이 수집한 신호로 실내 전파 지도 만들기</h3>
+    <p>한림대학교 본관 6층에서 이동 로봇의 위치와 BLE 신호 세기를 함께 기록했습니다. 이 데이터로 만든 지도와 사람이 걸으며 수집한 지도를 같은 위치 추정 알고리즘(k-NN)으로 비교했습니다. 로봇으로 만든 지도는 오차 분포의 대부분에서 더 작은 오차를 보였습니다.</p>
+    <p><a class="underlink" href="publications.html#kim2026radiomap">학술지 논문</a> · <a class="underlink" href="publications.html#park2026turtlebot">TurtleBot4 학회 논문</a></p>
+  </article>
+  <article class="research-note">
+    <p class="metadata">2026 · 제1저자 구두 발표</p>
+    <h3>블루투스 신호로 대학 식당 이용 인원 추정하기</h3>
+    <p>한 기기의 블루투스 주소가 바뀌면 인원 집계에서 중복이 생길 수 있습니다. 식당에서 측정한 신호 세기 패턴으로 중복을 줄인 뒤, 8일간 점심시간에 직접 센 인원과 비교했습니다. 학회 논문에서 보고한 평균 절대 오차는 7.6%였습니다.</p>
+    <a class="underlink" href="publications.html#kim2026occupancy">학회 논문과 발표 정보</a>
+  </article>
 </section>
